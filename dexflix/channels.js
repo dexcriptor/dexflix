@@ -22,13 +22,11 @@ HSIBWWWBIC: {
 	type: 'hls'
     },
 
-/*
 IJEDPUSVRF: {
-    name: 'GMA 7 (2)',
-    url: 'https://gsattv.akamaized.net/live/media0/gma7/Fairplay/gma7.m3u8',
+    name: 'GTV',
+    url: 'https://api.tiri.us.kg/hls/hls_channel_1143',
 	type: 'hls'
     },
-*/
     
 MHPMAICNSG: {
     name: 'TV5 HD',
