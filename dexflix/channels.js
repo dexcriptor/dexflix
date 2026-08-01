@@ -126,7 +126,7 @@ ETIEYDGLLW: {
 
 HUBRZHFYJR: {
     name: 'One PH',
-    url: 'https://qp-pldt-live-bpk-02-prod.akamaized.net/bpk-tv/oneph_sd/default/index.mpd',
+    url: 'https://ucdn.mediaquest.com.ph/bpk-tv/oneph_sd/default/index.mpd',
     keyId: '5e9a3c718d464f20b9157a6c2e4d8031',
     key: '7bf8a7666a2d572fe111b5f829c99266',
     type: 'mpd'
