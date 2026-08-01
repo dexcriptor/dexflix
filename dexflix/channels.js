@@ -381,7 +381,7 @@ XAQYGLJQPO: {
 
 NOKDTKBBOR: {
     name: 'ABC Australia',
-    url: 'https://qp-pldt-live-bpk-02-prod.akamaized.net/bpk-tv/abc_aus/default/index.mpd',
+    url: 'https://ucdn.mediaquest.com.ph/bpk-tv/abc_aus/default/index.mpd',
     keyId: 'd6f1a8c29b7e4d5a8f332c1e9d7b6a90',
     key: '790bd17b9e623e832003a993a2de1d87',
     type: 'mpd'
