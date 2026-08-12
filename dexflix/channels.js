@@ -18,7 +18,7 @@ QHUBKOCCQR: {
 
 HSIBWWWBIC: {
     name: 'GMA 7',
-    url: 'https://api.tiri.us.kg/hls/hls_channel_1093',
+    url: 'http://185.245.1.107/live/play/UVdveldUQlZjblF5VFN0SlMyUjRZMlozTUdrellUa3dUMk5ZVURBeFFrWjZVamxxVEhsblVuUnNPRDA9/440523',
 	type: 'hls'
     },
 
