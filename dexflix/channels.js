@@ -18,7 +18,7 @@ QHUBKOCCQR: {
 
 HSIBWWWBIC: {
     name: 'GMA 7',
-    url: 'http://185.245.1.107/live/play/UVdveldUQlZjblF5VFN0SlMyUjRZMlozTUdrellUa3dUMk5ZVURBeFFrWjZVamxxVEhsblVuUnNPRDA9/440523',
+    url: 'http://204.52.191.254/play/live.php?mac=00:1A:79:7b:ab:a5&stream=440523&extension=m3u8',
 	type: 'hls'
     },
 
