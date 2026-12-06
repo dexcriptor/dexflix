@@ -78,9 +78,9 @@ GLSLRFGOAU: {
 
 WFRKAMKUHN: {
     name: 'Cinema One',
-    url: 'https://abslive.akamaized.net/dash/live/2027618/c1ph/manifest.mpd',
-	keyId: '55eddd1e157e4c3b830866e4679e7032',
-    key: '525030e984567ba8df0af80660952368',
+    url: 'https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01006-abs-cbn-cinemaone-dash-abscbnono/index.mpd',
+	keyId: '58d0e56991194043b8fb82feb4db7276',
+    key: 'c116c612201e178193693eced13d7319',
     type: 'mpd'
     },
 
@@ -93,7 +93,7 @@ NZDTQAJULE: {
     },
 
 EQGQJDOCXW: {
-    name: 'MYX',
+    name: 'MYX Global',
     url: 'https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01006-abs-cbn-myxnola-dash-abscbnono/index.mpd',
 	keyId: 'f40a52a3ac9b4702bdd5b735d910fd2f',
     key: '35e4893c6e76546085941be3010932d4',
